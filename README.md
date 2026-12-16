@@ -1,16 +1,41 @@
-# React + Vite
+# Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio website built with React, Vite, and Tailwind CSS. The project showcases my front-end development skills, selected projects, and interest in creating responsive, user-centered web applications.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React
+- JavaScript
+- Vite
+- Tailwind CSS
+- Figma (UI/UX design)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive navigation with a mobile menu
+- Reusable React components
+- Dynamic project cards rendered from project data
+- About and contact sections
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Clone the repository and install dependencies:
+
+```bash
+git clone https://github.com/ysmnbuilds/portfolio-website.git
+cd portfolio-website
+npm install
+npm run dev
+```
+
+## Project Status
+
+**Work in progress.**
+
+The main homepage sections have been implemented. Visual design refinements, project detail pages, accessibility improvements, and testing are still in progress.
+
+## Author
+
+**YSMN Builds**
+
+GitHub: https://github.com/ysmnbuilds
