@@ -11,7 +11,7 @@ function Contact() {
         </p>
         <div className="flex flex-wrap gap-3">
           <a
-            href="#email"
+            href=""
             className="rounded-xl bg-primary px-4 py-3 text-background"
           >
             Email me →

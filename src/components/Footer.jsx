@@ -1,3 +1,4 @@
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 function Footer() {
   return (
     <footer className="w-full border-t border-border px-6 py-8">
@@ -9,11 +10,19 @@ function Footer() {
           <p className="text-base text-secondary">© 2026 Yasmin</p>
         </div>
         <div className="pflex-row flex flex-row gap-2">
-          <a href="#Github" className="text-x font-semibold">
-            GitHub ↗
+          <a
+            href="https://github.com/ysmnbuilds"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Github profile"
+          >
+            <FaGithub size={24} />
           </a>
-          <a href="#Linkedin" className="text-x font-semibold">
-            LinkedIn ↗
+          <a
+            href="https://www.linkedin.com/in/yasmin-haanpaa/"
+            className="text-x font-semibold"
+          >
+            <FaLinkedin size={24} />
           </a>
         </div>
       </div>

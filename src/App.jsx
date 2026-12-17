@@ -1,20 +1,16 @@
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import Projects from "./components/Projects";
-import Aboutme from "./components/Aboutme";
-import Contact from "./components/Contact";
-import Footer from "./components/Footer";
+import { Routes, Route } from "react-router";
+import Home from "./pages/Home";
+import ProjectDetail from "./pages/ProjectDetail";
+import Layout from "./components/Layout";
 
 function App() {
   return (
-    <>
-      <Navbar />
-      <Hero />
-      <Projects />
-      <Aboutme />
-      <Contact />
-      <Footer />
-    </>
+    <Routes>
+      <Route element={<Layout />}>
+        <Route path="/" element={<Home />} />
+        <Route path="/projects/:slug" element={<ProjectDetail />} />
+      </Route>
+    </Routes>
   );
 }
 
